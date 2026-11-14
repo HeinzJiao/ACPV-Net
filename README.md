@@ -23,6 +23,14 @@
 
 ACPV-Net combines semantically supervised multi-class segmentation, latent vertex heatmap generation, and PSLG-based topological reconstruction to convert aerial imagery into a topologically consistent vector basemap. This repository currently focuses on the `deventer512` setting.
 
+## Model Zoo
+
+| Training dataset | Checkpoint |
+| --- | --- |
+| [Deventer-512](https://huggingface.co/HeinzJiao/deventer512_vmamba-s_m_vh-ldm_kl4_b8) | [Download (ZIP)](https://huggingface.co/HeinzJiao/deventer512_vmamba-s_m_vh-ldm_kl4_b8/resolve/main/deventer512_vmamba-s_m_vh-ldm_kl4_b8.zip?download=true) |
+| [WHU Building](https://huggingface.co/HeinzJiao/whu_building_vmamba-small_512_vh_m_ldm_kl4_b8) | [Download (PTH)](https://huggingface.co/HeinzJiao/whu_building_vmamba-small_512_vh_m_ldm_kl4_b8/resolve/main/model_iter_0864000.pth?download=true) |
+| [Shanghai Building](https://huggingface.co/HeinzJiao/shanghai_building_vmamba-s_m_vh-ldm_kl4_b8) | [Download (PTH)](https://huggingface.co/HeinzJiao/shanghai_building_vmamba-s_m_vh-ldm_kl4_b8/resolve/main/model_iter_0160000.pth?download=true) |
+
 ## Environment Setup
 
 ```bash
