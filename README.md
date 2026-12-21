@@ -234,6 +234,7 @@ This repository belongs to a broader research line on polygonal vectorization fr
 
 | Paper | Venue | Focus | Resources |
 | --- | --- | --- | --- |
+| **TopoAgri** | arXiv 2026 | Agricultural parcel delineation with semantic-guided diffusion and topologically consistent polygonization. | [Paper](https://arxiv.org/abs/2609.07520) · [Code](https://github.com/HeinzJiao/TopoAgri) · [Weights](https://github.com/HeinzJiao/TopoAgri#model-zoo) |
 | **LDPoly** | ISPRS 2025 | Latent diffusion for polygonal road outline extraction in topographic mapping. | [Paper](https://doi.org/10.1016/j.isprsjprs.2025.10.005) · [Code](https://github.com/HeinzJiao/LDPoly) · [Data and Weights](https://drive.google.com/drive/folders/1jsjuZxFdU9a8q-m0TNCj1MfX9rixTYJl?usp=sharing) · [Demo](https://colab.research.google.com/drive/1IW5AGfn3w3y9wSquYgXolGhcVwIWkoNd#scrollTo=eval_run) |
 | **RoIPoly** | ISPRS 2025 | RoI query-based building polygon extraction with logit-guided vertex interaction. | [Paper](https://doi.org/10.1016/j.isprsjprs.2025.03.030) · [Code](https://github.com/HeinzJiao/RoIPoly) |
 | **PolyR-CNN** | ISPRS 2024 | End-to-end polygonal building outline extraction with efficient RoI-based modeling. | [Paper](https://doi.org/10.1016/j.isprsjprs.2024.10.006) · [Code](https://github.com/HeinzJiao/PolyR-CNN) |
