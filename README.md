@@ -27,9 +27,9 @@ ACPV-Net combines semantically supervised multi-class segmentation, latent verte
 
 | Training dataset | Checkpoint |
 | --- | --- |
-| [Deventer-512](https://huggingface.co/HeinzJiao/ACPV-Net-Deventer-512) | [Download (ZIP)](https://huggingface.co/HeinzJiao/ACPV-Net-Deventer-512/resolve/main/deventer512_vmamba-s_m_vh-ldm_kl4_b8.zip?download=true) |
-| [WHU Building](https://huggingface.co/HeinzJiao/ACPV-Net-WHU-Building) | [Download (PTH)](https://huggingface.co/HeinzJiao/ACPV-Net-WHU-Building/resolve/main/model_iter_0864000.pth?download=true) |
-| [Shanghai Building](https://huggingface.co/HeinzJiao/ACPV-Net-Shanghai-Building) | [Download (PTH)](https://huggingface.co/HeinzJiao/ACPV-Net-Shanghai-Building/resolve/main/model_iter_0160000.pth?download=true) |
+| Deventer-512 | [🤗 Hugging Face](https://huggingface.co/HeinzJiao/ACPV-Net-Deventer-512) |
+| WHU Building | [🤗 Hugging Face](https://huggingface.co/HeinzJiao/ACPV-Net-WHU-Building) |
+| Shanghai Building | [🤗 Hugging Face](https://huggingface.co/HeinzJiao/ACPV-Net-Shanghai-Building) |
 
 We recommend using `hf download` to get the full model repository, including the configuration and weights. Run the commands for your dataset from the ACPV-Net root.
 
