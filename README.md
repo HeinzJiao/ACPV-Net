@@ -13,7 +13,7 @@
     <a href="https://huggingface.co/datasets/HeinzJiao/Deventer-512">
       <img src="https://img.shields.io/badge/Hugging%20Face-Deventer--512-blue" alt="Hugging Face Dataset">
     </a>
-    <a href="https://huggingface.co/HeinzJiao/deventer512_vmamba-s_m_vh-ldm_kl4_b8">
+    <a href="https://huggingface.co/HeinzJiao/ACPV-Net-Deventer-512">
       <img src="https://img.shields.io/badge/Hugging%20Face-Checkpoint-orange" alt="Hugging Face Checkpoint">
     </a>
   </p>
@@ -27,9 +27,23 @@ ACPV-Net combines semantically supervised multi-class segmentation, latent verte
 
 | Training dataset | Checkpoint |
 | --- | --- |
-| [Deventer-512](https://huggingface.co/HeinzJiao/deventer512_vmamba-s_m_vh-ldm_kl4_b8) | [Download (ZIP)](https://huggingface.co/HeinzJiao/deventer512_vmamba-s_m_vh-ldm_kl4_b8/resolve/main/deventer512_vmamba-s_m_vh-ldm_kl4_b8.zip?download=true) |
-| [WHU Building](https://huggingface.co/HeinzJiao/whu_building_vmamba-small_512_vh_m_ldm_kl4_b8) | [Download (PTH)](https://huggingface.co/HeinzJiao/whu_building_vmamba-small_512_vh_m_ldm_kl4_b8/resolve/main/model_iter_0864000.pth?download=true) |
-| [Shanghai Building](https://huggingface.co/HeinzJiao/shanghai_building_vmamba-s_m_vh-ldm_kl4_b8) | [Download (PTH)](https://huggingface.co/HeinzJiao/shanghai_building_vmamba-s_m_vh-ldm_kl4_b8/resolve/main/model_iter_0160000.pth?download=true) |
+| [Deventer-512](https://huggingface.co/HeinzJiao/ACPV-Net-Deventer-512) | [Download (ZIP)](https://huggingface.co/HeinzJiao/ACPV-Net-Deventer-512/resolve/main/deventer512_vmamba-s_m_vh-ldm_kl4_b8.zip?download=true) |
+| [WHU Building](https://huggingface.co/HeinzJiao/ACPV-Net-WHU-Building) | [Download (PTH)](https://huggingface.co/HeinzJiao/ACPV-Net-WHU-Building/resolve/main/model_iter_0864000.pth?download=true) |
+| [Shanghai Building](https://huggingface.co/HeinzJiao/ACPV-Net-Shanghai-Building) | [Download (PTH)](https://huggingface.co/HeinzJiao/ACPV-Net-Shanghai-Building/resolve/main/model_iter_0160000.pth?download=true) |
+
+We recommend using `hf download` to get the full model repository, including the configuration and weights. Run the commands for your dataset from the ACPV-Net root.
+
+```bash
+# Deventer-512
+hf download HeinzJiao/ACPV-Net-Deventer-512 --local-dir checkpoints/ACPV-Net-Deventer-512
+unzip checkpoints/ACPV-Net-Deventer-512/deventer512_vmamba-s_m_vh-ldm_kl4_b8.zip -d outputs
+
+# WHU Building
+hf download HeinzJiao/ACPV-Net-WHU-Building --local-dir outputs/whu_building_vmamba-small_512_vh_m_ldm_v1.5
+
+# Shanghai Building
+hf download HeinzJiao/ACPV-Net-Shanghai-Building --local-dir outputs/shanghai_building_vmamba-s_m_vh-ldm_kl4_b8
+```
 
 ## Environment Setup
 
@@ -65,7 +79,7 @@ WHU Building   -> config-files/whu_building_vmamba-small_512_vh_m_ldm_kl4_b8.yam
 Shanghai       -> config-files/shanghai_building_vmamba-s_m_vh-ldm_kl4_b8.yaml
 ```
 
-The public release currently provides the codebase together with the [Deventer-512 benchmark](https://huggingface.co/datasets/HeinzJiao/Deventer-512) and the [Deventer-512 checkpoint](https://huggingface.co/HeinzJiao/deventer512_vmamba-s_m_vh-ldm_kl4_b8).
+The public release currently provides the codebase together with the [Deventer-512 benchmark](https://huggingface.co/datasets/HeinzJiao/Deventer-512) and the [Deventer-512 checkpoint](https://huggingface.co/HeinzJiao/ACPV-Net-Deventer-512).
 
 After downloading the dataset, place the entire `deventer_512` folder under:
 
