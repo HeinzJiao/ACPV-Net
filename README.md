@@ -238,12 +238,6 @@ This repository belongs to a broader research line on polygonal vectorization fr
 | **RoIPoly** | ISPRS 2025 | RoI query-based building polygon extraction with logit-guided vertex interaction. | [Paper](https://doi.org/10.1016/j.isprsjprs.2025.03.030) · [Code](https://github.com/HeinzJiao/RoIPoly) |
 | **PolyR-CNN** | ISPRS 2024 | End-to-end polygonal building outline extraction with efficient RoI-based modeling. | [Paper](https://doi.org/10.1016/j.isprsjprs.2024.10.006) · [Code](https://github.com/HeinzJiao/PolyR-CNN) |
 
-## License
-
-The original ACPV-Net source code and scripts are distributed under the [MIT License](LICENSE.md). Third-party code remains subject to its original licenses and copyright notices.
-
-Datasets and pretrained weights are governed by their respective terms and are outside the scope of this code license. The [Deventer-512 archive on 4TU.ResearchData](https://doi.org/10.4121/ad3d6742-dbb9-4339-9a0e-d7e1f616d859) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-
 ## Acknowledgements
 
 This repository benefits from the excellent open-source contributions of [HiSup](https://github.com/SarahwXU/HiSup), [Stable Diffusion](https://github.com/pesser/stable-diffusion), [LDPoly](https://github.com/HeinzJiao/LDPoly), and [VMamba](https://github.com/MzeroMiko/VMamba). We thank the authors for their great work.
